@@ -1,0 +1,5 @@
+/* App specific styles if any (most are in index.css or component css) */
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
